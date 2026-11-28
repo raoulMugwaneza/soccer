@@ -20,13 +20,13 @@ body {
 .central-displays{
 
     display: flex; 
-    gap: 50px; 
+    gap: 10 vw; 
 
 }
 
 .side-displays {
     flex:1; 
-    padding: 20vw; 
+    padding: 10vw; 
     margin: auto 5vh auto 5vh; 
 }
 
@@ -44,5 +44,12 @@ body {
 
 a {
     color: whitesmoke; 
+
+}
+
+#title{
+    display: flex;
+    align-items: center;
+    gap: 10px; 
 
 }

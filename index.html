@@ -9,29 +9,35 @@
 <body>
     <div class="central-displays">
     <div id="team1" class="side-displays">
-        <h1>Team a</h1>
+        <div id="title"><h1 id="team1Name"></h1><h2 id="goal1"></h2></div>
+        
+        <button id="team1button" onclick="add1()">Add</button>
         <div>
-            <li>
+            <ul id="firstDisplay">
 
-            </li>
+            </ul>
+            <button onclick="addPlayer1()">Add Player</button>
         </div>
-        <button>score</button>
+        <button onclick="score1()">score</button>
     </div>
     <div id="team2" class="side-displays">
-        <h1>Team b</h1>
+        <div id="title"><h1 id="team2Name"></h1><h2 id="goal2"></h2></div>
+
+        <button id="team2button" onclick="add2()">Add</button>
         <div>
-            <li>
+            <ul id="secondDisplay">
                 
-            </li>
+            </ul>
+            <button onclick="addPlayer2()">Add Player</button>
         </div>
-        <button>score</button>
+        <button onclick="score2()">score</button>
     </div>
    
 
     </div>
     
     <button id="centre-bottom" onclick="end()">End Session</button>
-    <div id="more"><a href="https://www.google.com">Go to these match statistics</a></div>
+    <div id="more"><a href="https://www.google.com">Go to the match statistics</a></div>
 
    
     
