@@ -3,6 +3,8 @@ let currentState= {score1:0,score2:0,
     team2:[]
 }
 
+
+
 let firstDisplay = document.getElementById("firstDisplay");
 let secondDisplay = document.getElementById("secondDisplay");
 
@@ -28,6 +30,11 @@ function end(){
 
 function add1(){
     let name = prompt('First Team name'); 
+    
+
+    //let the prompt add more data
+    //numero, cards, goals
+
     team1Name.innerText = name; 
 
    if (team1Name.textContent.trim() !== '') {
@@ -46,8 +53,14 @@ function add2(){
 }
 function displayPlayers() {
     firstDisplay.innerHTML = currentState.team1
-        .map(item => `<li>${item}</li>`)
+        .map(item => `<li>
+
+            ${item.name}, ${item.numero}, ${item.cards}
+            
+            </li>`)
         .join('');
+
+        //once the prompt adds data enough, let the display show them. 
 
     secondDisplay.innerHTML = currentState.team2
         .map(item => `<li>${item}</li>`)
@@ -56,19 +69,35 @@ function displayPlayers() {
 
 
 function addPlayer1() {
-    let details = prompt('Player name');
+    let playerName = prompt('Player name');
+    let numero = prompt('What number does he wear?')
+    let cards = prompt("Any yellow cards so far?");
+    let goals = prompt("Any goals so far?");
 
-    if (details && details.trim() !== "") {
-        currentState.team1.push(details.trim());
+    if (playerName && playerName.trim() !== "") {
+        currentState.team1.push({
+            name: playerName.trim(''), 
+            numero: numero,
+            cards: Number(cards) || 0, 
+            goals: Number(goals) || 0
+        });
         displayPlayers();
     }
 }
 
 function addPlayer2() {
-    let details = prompt('Player name');
+    let playerName = prompt('Player name');
+    let numero = prompt('What number does he wear?')
+    let cards = prompt("Any yellow cards so far?");
+    let goals = prompt("Any goals so far?");
 
-    if (details && details.trim() !== "") {
-        currentState.team2.push(details.trim());
+    if (playerName && playerName.trim() !== "") {
+        currentState.team2.push({
+            name: playerName.trim(''), 
+            numero: numero,
+            cards: Number(cards) || 0, 
+            goals: Number(goals) || 0
+        });
         displayPlayers();
     }
 }
